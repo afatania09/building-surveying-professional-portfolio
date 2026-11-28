@@ -1,0 +1,2 @@
+# England regulatory review checklist
+For each proposed work item record applicable requirement, evidence, approval route, responsible party and unresolved issue. Screen Building Regulations Parts A (structure), B (fire), C (moisture), F (ventilation), L (energy), K (stairs and guarding), and P (electrical safety), as applicable. Check planning permission, listed building status, Party Wall etc. Act 1996 and CDM 2015 separately. Verify current approved documents and transitional provisions before advice. No compliance determination made.
