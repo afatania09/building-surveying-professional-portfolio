@@ -1,0 +1,2 @@
+# P002 — Roof replacement and loft conversion
+Proposed desktop feasibility study; no measured survey yet. Obtain existing plans, roof geometry, structural arrangement and photographs with owner permission. Assess usable headroom after floor and insulation build-up, stair route, escape strategy, load paths, ventilation, moisture control and weatherproofing. Engineer to assess existing walls, foundations and new loads. Check planning constraints and building control route. Compare roof retention, dormer and replacement options; no option confirmed feasible.
