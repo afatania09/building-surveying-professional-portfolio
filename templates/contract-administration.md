@@ -1,0 +1,2 @@
+# Contract administration evidence framework
+Record appointment, authority, contract edition, scope, programme and responsibilities. Maintain instructions, requests for information, site meeting minutes, inspection records, variation log, payment assessments and completion records. Check contractual notice requirements and distinguish observations from formal instructions. Record actual advice and reviewer. This template does not confer authority to administer a contract.
