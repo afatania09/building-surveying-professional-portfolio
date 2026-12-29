@@ -1,0 +1,8 @@
+id,stage,scope,required_evidence,responsible_review,status
+H01,Pre-start,Scope and access,Appointment and approved drawings; user phasing and surveys,Employer and appointed designers,Proposed
+H02,Before disturbance,Hazardous materials,Appropriate survey; isolation and safe-work plan,Competent dutyholders,Proposed
+H03,Before manufacture,Services and compartment coordination,Coordinated design; resolved interface issues,MEP and fire designers,Proposed
+H04,Before concealment,Barriers and services interfaces,Located photographs; installation and test evidence; sign-off by appointed reviewer,Fire and MEP specialists,Proposed
+H05,Before finishes,Damp and substrates,Investigation findings; repair scope; acceptance evidence,Building surveyor and specialist,Proposed
+H06,Before phased occupation,Life safety and access,Fire strategy review; commissioning; safe access confirmation,Competent dutyholders,Proposed
+H07,Handover,Documentation and defects,Certificates; O&M; warranties; agreed defect list,Contract administrator and dutyholders,Proposed
