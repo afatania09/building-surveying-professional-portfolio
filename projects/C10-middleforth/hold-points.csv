@@ -1,0 +1,11 @@
+id,gate,required_evidence,proposed_responsible_role,status
+H01,Before intrusive work,Agreed scope and competent asbestos survey covering disturbance plus exclusions resolved,Dutyholder and appointed competent surveyor,Not verified
+H02,Before asbestos removal,Approved specialist scope and appropriate authorisations and controls,Competent specialist and dutyholders,Not verified
+H03,Before reoccupation after asbestos work,Applicable clearance and reoccupation evidence,Competent appointed parties,Not verified
+H04,Before roof access,Competent fragile-roof assessment and safe access plan,Contractor and competent designer,Not verified
+H05,Before structural alteration,Structural assessment and temporary works plan,Structural engineer and contractor,Not verified
+H06,Before cladding or roof installation,Coordinated specification and product compatibility/weather detailing,Designer and specialist contractor,Not verified
+H07,Before concealing work,Inspections and documented evidence for relevant interfaces,Appointed inspector and contractor,Not verified
+H08,Before operational use,Fire and services testing plus relevant approvals,Competent specialists and dutyholders,Not verified
+H09,Before completion certification,Contract requirements satisfied and outstanding defects recorded,Appointed contract administrator,Not verified
+H10,Before final account closure,Agreed variations and contractual defects process,Appointed QS and client,Not verified
