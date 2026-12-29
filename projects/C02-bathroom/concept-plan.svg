@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="565" viewBox="0 0 800 565">
+<rect width="800" height="565" fill="#fff"/>
+<g font-family="Arial,sans-serif" fill="#1f2937">
+<text x="24" y="33" font-size="21" font-weight="bold">C02 • Concept bathroom plan</text>
+<text x="24" y="58" font-size="13">Assumed dimensions — not surveyed, not for construction</text>
+<g stroke="#172b40" stroke-width="2" fill="none">
+<!-- nominal 0.15 drawing units/mm, internal 360 x 300 -->
+<path d="M110 135 H320 M410 135 H470 V435 H410 M290 435 H110 V135" stroke-width="6"/>
+<path d="M320 135 H410" stroke="#2c87bd" stroke-width="6"/>
+<path d="M290 435 v-120 M290 315 A120 120 0 0 1 410 435" stroke="#8491a3" stroke-dasharray="5 4"/>
+<rect x="110" y="135" width="105" height="255" rx="8" fill="#e7f1f3"/>
+<rect x="124" y="149" width="77" height="227" rx="16" stroke="#537785"/>
+<ellipse cx="433" cy="228" rx="30" ry="39" fill="#eef0f2"/>
+<rect x="403" y="185" width="60" height="22" rx="4" fill="#eef0f2"/>
+<rect x="360" y="150" width="80" height="22" rx="10" fill="#eef0f2"/>
+<path d="M110 103 H470 M110 94 V112 M470 94 V112 M86 135 V435 M77 135 H95 M77 435 H95" stroke="#53677c"/>
+<path d="M215 245 H263" stroke="#53677c"/>
+<path d="M440 160 H508 M462 230 H508 M365 135 V114 H508 M350 435 V475 H508" stroke="#53677c"/>
+</g>
+<g font-size="13">
+<text x="290" y="95" text-anchor="middle">2400 mm (internal)</text>
+<text x="75" y="285" transform="rotate(-90 75 285)" text-anchor="middle">2000 mm (internal)</text>
+<text x="224" y="237">Bath</text><text x="224" y="256">1700 × 700</text>
+<text x="517" y="118">600 mm window</text>
+<text x="517" y="165">Basin (indicative only)</text>
+<text x="517" y="235">WC (indicative only)</text>
+<text x="517" y="479">800 mm door opening</text>
+<text x="24" y="518">Wall height assumption: 2400 mm. Not a fixture layout approval.</text>
+<text x="24" y="540">Confirm clearances, drainage, door swing, accessibility and all dimensions on site.</text>
+</g></g></svg>
