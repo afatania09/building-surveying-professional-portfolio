@@ -2,6 +2,9 @@
 Professional building surveying portfolio aligned with RICS competencies, incorporating real world case studies, building pathology, defect investigations, construction technology, design, specification and regulatory compliance.
 
 ## Portfolio navigation
+- [Progressive case-study programme](projects/case-study-programme.md)
+- [C02 — bathroom renewal](projects/C02-bathroom/README.md)
+- [C09 — Queens Road 3 office refurbishment](projects/C09-queens-road-office/README.md)
 - [Competency audit](competencies/audit.md)
 - [Wicken pathology](projects/P001-wicken/desktop-appraisal.md)
 - [Loft feasibility](projects/P002-loft/feasibility.md)
