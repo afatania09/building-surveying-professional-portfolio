@@ -1,0 +1,9 @@
+id,location,target,method,interpretation_limit,hold_point,status
+I01,External ground and wall base,Levels and drainage,Visual and measured sketch,Access and material unknown,Verify before ground works,Not inspected
+I02,Roof and rainwater system,Leaks and discharge,Safe ground-level observation or competent specialist,Hidden junctions not verified,No unsafe roof access,Not inspected
+I03,Internal external-wall faces,Location and nature of markings,Photographic defect map with permission,Appearance alone not diagnosis,Investigate pattern,Not inspected
+I04,Living spaces,Humidity and temperature,Time series and surface-temperature checks,Seasonality and instrument limitations,Interpret alongside fabric,Not inspected
+I05,Wall fabric,Moisture and salts,Comparative readings and justified specialist testing,Electrical response not absolute masonry water content,Permission and hazard assessment before samples,Not inspected
+I06,Concealed floor/subfloor,Timber and ventilation,Competent specialist survey,No opening up without permission,Refer if decay or instability suspected,Not inspected
+I07,Services and drainage,Leakage,Competent specialist tests,Access dependent,Repair confirmed source,Not inspected
+I08,After remedial work,Drying and recurrence,Repeat location and method records,Allow for seasonal conditions,Reassess before reinstatement,Not inspected
