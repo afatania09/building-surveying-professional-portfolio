@@ -2,7 +2,9 @@
 Professional building surveying portfolio aligned with RICS competencies, incorporating real world case studies, building pathology, defect investigations, construction technology, design, specification and regulatory compliance.
 
 ## Portfolio navigation
-- [Progressive case-study programme](projects/case-study-programme.md)
+- [Progressive case-study programme — 28 cases](projects/case-study-programme.md)
+- [Wembley and Brent — 13 local case briefs](projects/wembley-case-studies.md)
+- [CAD competency mapping](competencies/wembley-cad-map.csv)
 - [C02 — bathroom renewal](projects/C02-bathroom/README.md)
 - [C04 — Victorian auction terrace, damp appraisal](projects/C04-mustow-street/README.md)
 - [C10 — Middleforth industrial refurbishment](projects/C10-middleforth/README.md)
