@@ -36,9 +36,9 @@ All six have an explicit practical evidence gap. “Desktop v1” is not a quali
 |---|---|---|---|---|
 | 16 | Advanced | Shelley Gardens flat conversion | Investigate retained structure, roof junctions and moisture; verify fire/acoustic separation and conversion approvals. | Desktop study v1 |
 | 17 | Intermediate | Preston Road infill dwelling | Review founding strategy, adjoining fabric, roof drainage, privacy, accessibility and party wall interfaces. | Desktop study v1 |
-| 18 | Advanced | Ealing Road warehouse-to-housing | Hazardous materials and ground investigation; glazing and privacy interfaces; construction inspection plan. | Public-source screened brief |
-| 19 | Advanced | Elsley Primary School expansion | Live-school safeguards, accessibility ramp, existing fabric interface, commissioning and inspection hold points. | Public-source screened brief |
-| 20 | Complex | London Road SEND school | Inclusive design, safeguarding, acoustic and environmental services; drainage and condition discharge. | Public-source screened brief |
+| 18 | Advanced | Ealing Road warehouse-to-housing | Hazardous materials and ground investigation; glazing and privacy interfaces; construction inspection plan. | Desktop study v1 |
+| 19 | Advanced | Elsley Primary School expansion | Live-school safeguards, accessibility ramp, existing fabric interface, commissioning and inspection hold points. | Desktop study v1 |
+| 20 | Complex | London Road SEND school | Inclusive design, safeguarding, acoustic and environmental services; drainage and condition discharge. | Desktop study v1 |
 | 21 | Complex | Elm Road / St Johns Road aparthotel | Basement waterproofing; mixed-use fire strategy and building classification; acoustic separation. | Public-source screened brief |
 | 22 | Complex | Bridgewater Road industrial/residential co-location | Co-location: structure, acoustic isolation, ventilation, fire engineering and HRB classification review. | Desktop study v1 |
 | 23 | Complex | High Road student accommodation | Compartmentation and inclusive rooms; review BSR gateways, interfaces and facade maintenance. | Public-source screened brief |
@@ -48,4 +48,4 @@ All six have an explicit practical evidence gap. “Desktop v1” is not a quali
 | 27 | Advanced | Barham Park maintenance and procurement | Priority repair diagnosis, condition survey, occupied tenant communication and inspection/contract administration. | Desktop study v1 |
 | 28 | Basic | The Fairway conservation windows and porch | Condition, timber repair, ventilation and glazing performance; current Article 4/consent check before specifying. | Desktop study v1 |
 
-[Case briefs, source links and detailed studies](wembley-case-studies.md). Programme now 28 distinct planned cases: 11 desktop studies (including five new local studies), four existing partial studies, eight screened local briefs and five original proposed cases. Count reflects study development only, not actual RICS competence. For generic roof/window/heritage topics, cross-reference local studies rather than duplicate outcomes; any future generic case must have distinct scope and evidence.
+[Case briefs, source links and detailed studies](wembley-case-studies.md). Programme now 28 distinct planned cases: 14 desktop studies (including eight local studies), four existing partial studies, five screened local briefs and five original proposed cases. Count reflects study development only, not actual RICS competence. For generic roof/window/heritage topics, cross-reference local studies rather than duplicate outcomes; any future generic case must have distinct scope and evidence.
