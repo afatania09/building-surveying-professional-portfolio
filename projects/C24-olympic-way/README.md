@@ -1,0 +1,32 @@
+# C24 | Olympic House and Novotel — retained hotel, vertical extension and mixed-use interfaces
+
+**Evidence status — 1 January 2027:** independent desktop learning based on public planning records; proposed inspection, specification and escalation protocol, not observations or a condition report. No appointment, inspections, certification or candidate professional advice claimed. Verify issued planning notices, current status and regulatory regime applicable to work.
+
+## Verified scope and historically reported issue
+Application 21/2130, May 2023, proposes demolition of the office at no. 3, residential/new hotel/retail development and six additional floors to part of the existing hotel (plus local infill), adding 95 hotel rooms. 172 dwellings include a separate dwelling at the top of the new hotel. New hotel 260 rooms under different anticipated operator, pool/gym and access via an existing basement ramp. Report identifies 12,529 m² existing hotel/retail area and 29,893 m² additional proposed GIA across uses. Report paras 293–295 state that combustible cladding removal/replacement was then in progress with separate planning reference 22/3587; a pre-development condition was recommended securing full removal/replacement. Do not infer that it remains defective or that works are now complete. Obtain dated discharge and completion evidence.
+
+## Existing fabric investigation proposal
+| System | Desktop question | Evidence expected before intervention |
+|---|---|---|
+| Structure/foundations | Can existing hotel carry additional loads and lateral effects? | As-built structural information, site investigation, competent engineer analysis, verified load path, material tests if appropriate |
+| Envelope/cladding | Are retained and replacement systems compatible with extension and approved fire design? | 22/3587 scope, current condition via authorised inspection, specialist system records and sign-off, evidence of condition discharge |
+| Roof and upward extension | Temporary weather protection, increased wind exposure, movement and drainage at tie-ins | Temporary works and phased waterproofing design, approved sequencing and pre-cover inspection, specialist water testing |
+| Shared basement/ramp | Structural loading, traffic conflicts, drainage/fire separations, differing operator responsibilities | Condition/dilapidation survey with permission, engineer and fire review, approved management/access and maintenance agreements |
+| Services and operational hotel | Capacity for extra rooms, riser penetrations, plant controls and interruptions | Measured loads and services survey, engineer approval, agreed isolation and temporary services, integrated commissioning |
+| New-to-old interfaces | Differential movement, water ingress, flanking sound, fire spread | Coordinated section details; inspect movement joints, rated barriers and penetrations before cover; verify specialist test evidence |
+| Hotel/residential separation | Evacuation, lifts/corridors, shared systems and use-specific statutory duties | Confirm statutory building definition and occupancy, fire engineering strategy, building control/BSR scope, dutyholder records |
+| Public realm and access | Safe construction and public movement in busy event area, drainage and phased paths | Approved logistics and traffic arrangements, segregated routes, temporary works checks, site/client risk review |
+
+## Regulatory and contract administration
+Existing hotel extension and linked new residential buildings cannot be treated as one generic hotel exclusion. Determine each statutory building and unit count using section drawings, use, connections and regulatory guidance; a wholly hotel building is excluded from HRB, but mixed uses with residential units may qualify if statutory height/storeys and other criteria are met. The new hotel contains one separate apartment per report, so no automatic conclusion without understanding its connections and residential unit count. Residential towers are likely in scope; confirm transitional status, design/occupation regime and formal decisions with competent specialists. The report records revised escape-stair design and planning fire review; not a substitute for verified building-control approval.
+
+Suggested decisions:
+1. Freeze design base (approved revisions, statutory notices, cladding evidence, existing building survey). Do not release construction merely because planning committee resolved to approve.
+2. Agree an engineer-led structural survey and load assessment before any extension recommendation; maintain condition schedule and monitoring plan.
+3. Agree operational method/decant and temporary fire/egress strategy with appointed team and operators, check isolations, temporary roof and protected services. Stop and escalate any unsafe work or missing approval; not an instruction to carry out hazardous tasks.
+4. Log changes separately by new build, retained hotel, interface and public realm. Verify party responsible, scope, approval and technical implications with QS/employer's agent before instruction.
+5. Separate pre-cover inspections, testing/commissioning, planning discharge and statutory completion from contractual completion. No premature certification; preserve records, correct defects and reverify with specialists.
+
+**CAD learning:** building pathology, inspection, construction technology and environmental services, design/specification and contract administration. Candidate evidence: personally agreed access and scope, real condition findings, specialist referral, reasoned written advice and review. No evidence of actual condition or work currently claimed.
+
+Sources: [committee report](https://democracy.brent.gov.uk/documents/s131989/4.%2021.2130%20Olympic%20House.pdf), proposal/Floorspace table, amendments and paras 293–295; [committee resolution](https://democracy.brent.gov.uk/mgAi.aspx?ID=65371); [HRB new building guidance](https://www.gov.uk/guidance/criteria-for-determining-whether-a-new-building-that-is-being-designed-and-constructed-is-a-higher-risk-building); [existing building guidance](https://www.gov.uk/guidance/criteria-for-determining-whether-an-existing-building-is-a-higher-risk-building-during-building-work); [BSR approval guidance](https://www.gov.uk/guidance/building-control-approval-for-higher-risk-buildings). [Source register](../../evidence/wembley-C21-C24-source-register.csv) · [Inspection hold-point register](../../projects/wembley-complex-inspection-register.csv) · [CAD map](../../competencies/wembley-cad-map.csv)
